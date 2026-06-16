@@ -134,6 +134,14 @@ nav a:hover::after {
   margin-bottom: 15px;
 }
 
+.about-text a{
+  text-decoration: none;
+}
+
+.about-text a:hover{
+  color: #215995
+}
+
 /* SERVICES */
 
 .section-title {
@@ -233,6 +241,10 @@ footer {
 .footer-info a {
   color: inherit;
   text-decoration: none;
+}
+
+.footer-info a:hover {
+  color: #cccccc;
 }
 
 .footer-info img {
