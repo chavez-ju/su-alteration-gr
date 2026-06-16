@@ -252,6 +252,15 @@ footer {
   border: 0;
 }
 
+.footer-map a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-map a:hover{
+  color: #cccccc;
+}
+
 /* MOBILE */
 
 @media (max-width: 900px) {
