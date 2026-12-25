@@ -12,7 +12,7 @@
     <link rel="icon" href="images/logo.png" />
     <link rel="stylesheet" href="style.css" />
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Carattere&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Carattere&family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
   </head>
 
   <body>
@@ -23,7 +23,7 @@
         <div class="container nav-wrapper">
           <a href="#" class="logo">Su Alterations</a>
 
-          <div class="menu-toggle" id="mobile-menu">☰</div>
+          <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
 
           <nav id="nav-menu" aria-label="Main navigation">
             <a href="#about">About</a>
@@ -40,7 +40,7 @@
           <img src="images/store.png" alt="Su Alterations storefront" />
 
           <div class="about-text">
-            <h1>Located in Grand Rapids, MI</h1>
+            <h1>Located in Grand&nbsp;Rapids,&nbsp;MI</h1>
 
             <p>Su Alterations, located inside <strong>Woodland Mall</strong>, is a family-owned business with over 30 years of experience providing high-quality alterations and tailoring services.</p>
 
@@ -54,17 +54,19 @@
 
       <section id="services" class="section">
         <div class="container">
-          <h2 class="section-title">Alteration & Tailoring Services</h2>
+          <div class="section-head">
+            <h2 class="section-title">Alteration & Tailoring Services</h2>
 
-          <p class="section-subtitle">We alter a variety of garments. Bring items in-store to see what we can do.</p>
+            <p class="section-subtitle">We alter a variety of garments. Bring items in-store to see what we can do.</p>
+          </div>
 
           <div class="service-grid">
-            <div class="service-card">
+            <div class="service-card service-card-large">
               <img src="images/bridal.png" alt="Bridal alterations" />
               <h3>Bridal</h3>
             </div>
 
-            <div class="service-card">
+            <div class="service-card service-card-large">
               <img src="images/formal.png" alt="Formal alterations" />
               <h3>Formal</h3>
             </div>
@@ -95,53 +97,55 @@
 
       <section id="faq" class="section">
         <div class="container">
-          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="faq-layout">
+            <h2 class="section-title">Frequently Asked Questions</h2>
 
-          <div class="faq-grid">
-            <div class="faq-item">
-              <h4>Are appointments required?</h4>
-              <p>No appointments are needed.</p>
+            <div class="faq-grid">
+              <div class="faq-item">
+                <h4>Are appointments required?</h4>
+                <p>No appointments are needed.</p>
+              </div>
+
+              <div class="faq-item">
+                <h4>How long do alterations take?</h4>
+                <p>Timing depends on the garment and alteration type.</p>
+              </div>
+
+              <div class="faq-item">
+                <h4>How much do alterations cost?</h4>
+                <p>Please bring garments in-store for a free quote.</p>
+              </div>
+
+              <div class="faq-item">
+                <h4>Do you provide measurements?</h4>
+                <p>No measurement services are provided.</p>
+              </div>
+
+              <div class="faq-item">
+                <h4>Do you do embroidery?</h4>
+                <p>No embroidery services.</p>
+              </div>
+
+              <div class="faq-item">
+                <h4>Are heels required for dress fittings?</h4>
+                <p>If you will wear heels with your dress, please bring them.</p>
+              </div>
+
+              <div class="faq-item">
+                <h4>When are your busiest seasons?</h4>
+                <p>April–May (prom and wedding season).</p>
+              </div>
+
+              <div class="faq-item">
+                <h4>Do you do custom projects?</h4>
+                <p>Custom projects must be approved by Su during December or January.</p>
+              </div>
             </div>
 
-            <div class="faq-item">
-              <h4>How long do alterations take?</h4>
-              <p>Timing depends on the garment and alteration type.</p>
+            <div class="faq-images">
+              <img src="images/su-alterations-outside.jpg" alt="Su Alterations sign beside the Woodland Mall entrance" />
+              <img src="images/su-alterations-outside-macys.jpg" alt="Su Alterations seen from the parking lot, next to Macy’s" />
             </div>
-
-            <div class="faq-item">
-              <h4>How much do alterations cost?</h4>
-              <p>Please bring garments in-store for a free quote.</p>
-            </div>
-
-            <div class="faq-item">
-              <h4>Do you provide measurements?</h4>
-              <p>No measurement services are provided.</p>
-            </div>
-
-            <div class="faq-item">
-              <h4>Do you do embroidery?</h4>
-              <p>No embroidery services.</p>
-            </div>
-
-            <div class="faq-item">
-              <h4>Are heels required for dress fittings?</h4>
-              <p>If you will wear heels with your dress, please bring them.</p>
-            </div>
-
-            <div class="faq-item">
-              <h4>When are your busiest seasons?</h4>
-              <p>April–May (prom and wedding season).</p>
-            </div>
-
-            <div class="faq-item">
-              <h4>Do you do custom projects?</h4>
-              <p>Custom projects must be approved by Su during December or January.</p>
-            </div>
-          </div>
-
-          <div class="faq-images">
-            <img src="images/su-alterations-outside.jpg" />
-            <img src="images/su-alterations-outside-macys.jpg" />
           </div>
         </div>
       </section>
@@ -150,35 +154,43 @@
     <footer>
       <div class="container footer-grid">
         <div class="footer-info">
-          <h3>Hours</h3>
+          <div class="footer-item">
+            <h3>Hours</h3>
 
-          <p>
-            Monday–Saturday: 11:00 AM – 8:00 PM<br />
-            Sunday: 12:00 PM – 6:00 PM
-          </p><br>
+            <p>
+              Monday–Saturday: 11:00 AM – 8:00 PM<br />
+              Sunday: 12:00 PM – 6:00 PM
+            </p>
+          </div>
 
-          <h3>Location</h3>
+          <div class="footer-item">
+            <h3>Location</h3>
 
-          <p>
-            3195 28th St SE<br />
-            Woodland Mall (Near Macy’s)<br />
-            Grand Rapids, MI 49512
-          </p><br>
+            <p>
+              3195 28th St SE<br />
+              Woodland Mall (Near Macy’s)<br />
+              Grand Rapids, MI 49512
+            </p>
+          </div>
 
-          <h3>Phone</h3>
+          <div class="footer-item">
+            <h3>Phone</h3>
 
-          <p>
-            <a href="tel:16169757877">(616) 975-7877</a>
-          </p><br>
+            <p>
+              <a href="tel:16169757877">(616) 975-7877</a>
+            </p>
+          </div>
 
-          <h3>Stay Connected With Us!</h3>
+          <div class="footer-item">
+            <h3>Stay Connected With Us!</h3>
 
-          <a href="https://www.facebook.com/profile.php?id=100043147221610" target="_blank"> <img src="images/facebook.png" alt="Facebook" /> </a>
+            <a href="https://www.facebook.com/profile.php?id=100043147221610" target="_blank"> <img src="images/facebook.png" alt="Facebook" /> </a>
+          </div>
         </div>
 
         <div class="footer-map">
           <div class="map-card">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2921.92165292598!2d-85.59192412264406!3d42.91669329975196!2m3!1f0!3f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88184d39194b1905%3A0x3a7eaed0b9eca964!2sSu%20Alteration!5e0!3m2!1sen!2sus" loading="lazy"> </iframe>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2921.92165292598!2d-85.59192412264406!3d42.91669329975196!2m3!1f0!3f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88184d39194b1905%3A0x3a7eaed0b9eca964!2sSu%20Alteration!5e0!3m2!1sen!2sus" loading="lazy" title="Map to Su Alterations"> </iframe>
 
             <a class="map-button" href="https://maps.app.goo.gl/vCdhsp8taKPErNuZ9" target="_blank"> View on Google Maps </a>
           </div>
@@ -186,7 +198,7 @@
       </div>
 
       <div class="container footer-bottom">
-        <p><br>© <span id="year"></span> Su Alterations. Some rights reserved.</p>
+        <p>© <span id="year"></span> Su Alterations. Some rights reserved.</p>
       </div>
     </footer>
 
@@ -195,41 +207,18 @@
 
       const menu = document.getElementById("mobile-menu");
       const nav = document.getElementById("nav-menu");
-      const header = document.querySelector(".top-wrapper");
 
-      // Toggle menu
-      menu.addEventListener("click", () => {
-        nav.classList.toggle("active");
-        menu.textContent = nav.classList.contains("active") ? "✕" : "☰";
-      });
+      function setMenu(open) {
+        nav.classList.toggle("active", open);
+        menu.textContent = open ? "✕" : "☰";
+        menu.setAttribute("aria-expanded", open);
+      }
 
-      // Perfect scroll behavior
-      document.querySelectorAll("#nav-menu a").forEach((link) => {
-        link.addEventListener("click", (e) => {
-          const isMenuOpen = nav.classList.contains("active");
+      menu.addEventListener("click", () => setMenu(!nav.classList.contains("active")));
 
-          // ONLY override scroll if menu is open
-          if (isMenuOpen) {
-            e.preventDefault();
-
-            const target = document.querySelector(link.getAttribute("href"));
-
-            // Close menu first
-            nav.classList.remove("active");
-            menu.textContent = "☰";
-
-            setTimeout(() => {
-              const headerHeight = header.offsetHeight;
-              const offsetTop = target.offsetTop - headerHeight + 25;
-
-              window.scrollTo({
-                top: offsetTop,
-                behavior: "smooth",
-              });
-            }, 50);
-          }
-          // If menu is closed → let default anchor behavior happen (no JS scroll)
-        });
+      // Close the mobile menu after choosing a section
+      nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => setMenu(false));
       });
     </script>
   </body>
